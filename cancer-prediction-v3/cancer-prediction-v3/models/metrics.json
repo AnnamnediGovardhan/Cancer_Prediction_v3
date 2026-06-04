@@ -1,0 +1,6 @@
+{
+  "note": "Run 'python backend/train.py' to generate real metrics. This file is a placeholder.",
+  "accuracy": null,
+  "roc_auc": null,
+  "f1": null
+}
